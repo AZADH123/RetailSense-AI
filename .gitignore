@@ -1,0 +1,76 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Frontend
+node_modules/
+dist/
+build/
+.next/
+
+# Machine learning artifacts
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.ckpt
+*.pt
+*.onnx
+mlruns/
+artifacts/
+checkpoints/
+
+# Data
+data/raw/
+data/private/
+data/processed/
+*.parquet
+*.db
+*.sqlite3
+
+# Databricks
+.databricks/
+.databrickscfg
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+!*.example.tfvars
+
+# Credentials
+*.pem
+*.key
+credentials.json
+secrets/
+kubeconfig
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+backend/test_azure.py
