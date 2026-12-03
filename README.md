@@ -2,7 +2,7 @@
 
 An AI-powered platform that forecasts retail sales and provides GenAI-driven decision support.
 
-![Sales Forecast Dashboard](./images/dashboard.png)
+![Sales Forecast Dashboard](C:\Users\hp\Downloads\sales_ai_project-main\sales_ai_project-main\images\Screenshot 2026-12-02 223514.png)
 
 ## Overview
 
