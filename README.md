@@ -64,4 +64,3 @@ MIT License
 
 ---
 
-**Follow along:** [AaiTech - Sandesh Hase](https://youtube.com/@sandesh-hase?si=oaopw_Sq6xZKDsca)
